@@ -198,7 +198,7 @@ class StickBug:
 
     def process_image(self):
         """Calculate the image's offset and scale in the video."""
-        # resized image to fit video resolution without cropping
+        # resize image to fit video resolution without cropping
         scale = min(self._video_resolution[0] / self._img.width, self._video_resolution[1] / self._img.height)
         self._img_scaled = self._img.resize((int(self._img.width * scale), int(self._img.height * scale)))
 
