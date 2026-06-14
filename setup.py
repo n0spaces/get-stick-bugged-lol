@@ -4,13 +4,13 @@ with open('README.md', 'r') as fh:
     long_description = fh.read()
 
 setuptools.setup(
-    name='get-stick-bugged-lol',
-    version='1.0.1',
-    author='n0spaces',
+    name='get-stick-bugged-lol-fork',
+    version='1.0.2',
+    author='yesseruser',
     description="'Get stick bugged' video generator",
     long_description=long_description,
     long_description_content_type='text/markdown',
-    url='https://github.com/n0spaces/get_stick_bugged_lol',
+    url='https://github.com/yesseruser/get_stick_bugged_lol',
     packages=setuptools.find_packages(),
     package_data={'gsbl': ['media/*.*']},
     entry_points={'console_scripts': ['gsbl=gsbl.__main__:main']},
