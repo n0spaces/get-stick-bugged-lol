@@ -1,6 +1,8 @@
 # get-stick-bugged-lol
-A Python module and command-line tool that generates a 
+A fork of the Python module and command-line tool that generates a 
 [Get Stick Bugged Lol](https://knowyourmeme.com/memes/get-stick-bugged-lol) video from any image.
+
+Original by: [n0spaces](https://github.com/n0spaces/get-stick-bugged-lol)
 
 ## Example
 ```commandline
